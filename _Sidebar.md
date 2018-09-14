@@ -1,7 +1,7 @@
 [Home](https://github.com/gpa-fryk-industries/CDIO/wiki)
 
 
-Firmware
+Firmware:
 * [MCU](https://github.com/gpa-fryk-industries/CDIO/wiki/Firmware-MCU)
 * [FPGA](https://github.com/gpa-fryk-industries/CDIO/wiki/Firmware-FPGA)
 
